@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Writings · 王业欣的文章集</title>
+<meta name="description" content="个人 HTML 文章与走访报告合集">
+<style>
+  :root {
+    --green: #5aaa80;
+    --green-light: #e8f5ee;
+    --green-mid: #4a9970;
+    --text-primary: #1a1a1a;
+    --text-secondary: #4a4a4a;
+    --text-muted: #7a7a7a;
+    --text-faint: #9a9a9a;
+    --bg: #f6f5f3;
+    --border: #e8e5e0;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text-primary);
+    line-height: 1.85;
+  }
+  .container {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 64px 24px 80px;
+  }
+  header { margin-bottom: 56px; }
+  .site-label {
+    display: inline-block;
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: var(--green-mid);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  h1 {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin-bottom: 16px;
+  }
+  .site-desc {
+    color: var(--text-muted);
+    font-size: 15px;
+    max-width: 480px;
+  }
+  .divider {
+    height: 1px;
+    background: var(--border);
+    margin: 48px 0;
+  }
+  .article-list { list-style: none; }
+  .article-item {
+    padding: 24px 20px;
+    margin-bottom: 16px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    transition: border-color 0.2s ease, transform 0.2s ease;
+  }
+  .article-item:hover {
+    border-color: var(--green);
+    transform: translateY(-2px);
+  }
+  .article-item a {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+  .article-date {
+    font-size: 13px;
+    color: var(--text-faint);
+    font-family: ui-monospace, "SF Mono", Menlo, monospace;
+    margin-bottom: 6px;
+  }
+  .article-title {
+    font-size: 19px;
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+  .article-title .arrow {
+    color: var(--green-mid);
+    font-weight: 400;
+    margin-left: 6px;
+    transition: margin-left 0.2s ease;
+  }
+  .article-item:hover .arrow { margin-left: 12px; }
+  .article-desc {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 12px;
+    color: var(--green-mid);
+    background: var(--green-light);
+    border-radius: 4px;
+    padding: 2px 8px;
+    margin-top: 10px;
+  }
+  footer {
+    margin-top: 64px;
+    color: var(--text-faint);
+    font-size: 13px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <span class="site-label">Writings</span>
+    <h1>文章与报告</h1>
+    <p class="site-desc">个人写作合集：HTML 文章、走访洞察与数据分析报告。点击任意条目开始阅读。</p>
+  </header>
+
+  <ul class="article-list">
+    <li class="article-item">
+      <a href="./zhidian-zoufang-20260603/">
+        <div class="article-date">2026-06-03</div>
+        <div class="article-title">智能点餐走访洞察报告 <span class="arrow">→</span></div>
+        <div class="article-desc">到餐商家走访洞察：智能点餐产品在真实门店中的落地情况、商家反馈与体验问题。</div>
+        <span class="tag">走访洞察</span>
+      </a>
+    </li>
+  </ul>
+
+  <footer>Powered by GitHub Pages · Yexindew/writings</footer>
+</div>
+</body>
+</html>
